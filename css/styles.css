@@ -575,3 +575,7 @@ body[data-mix="on"] .seg-level button{opacity:.75}
 .legs li{font-size:14px;color:var(--muted);display:flex;flex-direction:column}
 .legs li b{font-family:var(--mono);font-weight:500;font-size:14px;color:var(--ink)}
 .legs li.lay{font-family:var(--mono);font-size:12px;padding-left:10px;border-left:2px dashed var(--line)}
+.fl .tot{font-family:var(--mono);font-size:12px;color:var(--sea)}
+.tr-t{min-width:640px}
+.tr-t td.d{font-family:var(--mono);font-size:13px;white-space:nowrap;color:var(--muted)}
+.tr-t tr.fly td:first-child{box-shadow:inset 4px 0 0 var(--deep)}

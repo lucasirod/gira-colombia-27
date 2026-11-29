@@ -42,3 +42,17 @@ Llegamos a Medellín 06:28: pedirle al hostel guardar valijas o check-in tempran
 3. Vuelos internos: Medellín → Santa Marta (mar 12) y Cartagena → San Andrés (mié 20).
 4. Hostels de la costa y San Andrés, con cancelación gratis.
 5. Noche en Cabo San Juan y barco a Cholón.
+
+## Duración de los vuelos (hora local; Colombia está 2 h atrás de Argentina)
+
+- Ida del grupo: 12 h 28 min en total (2 h 22 min + escala de 3 h 51 min en Santiago + 6 h 15 min).
+- Vuelta del grupo: 15 h 55 min (1 h 20 min + escala de 2 h 15 min en Cartagena + 3 h 45 min + escala de 4 h 15 min en Lima + 4 h 20 min).
+- Vuelta del Reja: 17 h 20 min (2 h 10 min + escala de 6 h en Bogotá + 3 h 15 min + escala de 1 h 30 min en Lima + 4 h 25 min).
+
+## Traslados entre paradas y cuándo conviene
+
+Está en la slide "Confirmado · traslados" (sale de `03-itinerario.md` y `05-investigacion.md`):
+Medellín → Santa Marta en vuelo de la mañana (1 h 30 min) para llegar a Minca con luz;
+Minca → Tayrona a las 6 am por el cupo; Palomino → Cartagena ~7 h, temprano y nunca
+el día de un vuelo; Cartagena → San Andrés en vuelo de la mañana (1 h); el sáb 23 el
+grupo tiene que estar en el aeropuerto de San Andrés ~11:45.
