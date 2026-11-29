@@ -34,3 +34,16 @@ Preguntas que fueron surgiendo mientras se armaba el viaje, y cómo quedaron.
 - **Gris 2, cuánta isla:** ¿llegar a San Andrés el mar 19 (4 noches) o el mié 20 (3 noches)? En octubre había quedado en 3 porque 4 era mucho, pero ahora se sabe que el sábado 23 es solo la mañana (el grupo vuela 13:45).
 - **Gris 3, Barú:** si entra, sale algo de la zona de Santa Marta. Opciones en la página: Barú en lugar de Palomino (mismo tipo de plan, mejor agua, se pierde el tubing), en lugar de Minca (queda todo playa) o no sumarlo (se ve de pasada el día de Cholón). Recomendación de Claude: si entra, que reemplace a Palomino; Minca y Tayrona fueron "lo mejor" según el amigo que hizo el viaje.
 - Pros y contras de cada opción, comparación de Minca, Tayrona, Palomino, Santa Marta y Barú, y una conclusión por lugar: en la slide "Confirmado · gris 3 a fondo".
+
+## Votación del 29 de noviembre de 2026 (pizarrón)
+Noches por bloque, sobre 14 (sáb 9 → sáb 23). Monti no votó todavía.
+
+| | Medellín | Minca | Tayrona | Cartagena | Barú | San Andrés |
+|---|---|---|---|---|---|---|
+| Estándar | 3 | 2 | 2 | 3 (con Barú) | — | 4 |
+| Lucas | 3 | 0 | 3 | 3 | 1 | 4 |
+| Reja | 3 | 3 | 2 | 2 | 1 | 3* |
+| Mati | 2 | 2 | 3 | 3 | 1 | 3 |
+| Seba | 3 | 2 | 3 | 2 | 0 | 4 |
+
+\* El Reja vuelve el sábado 23 a las 20:40. Palomino no aparece en ningún voto. El orden de los bloques es el de la opción A del gris 1 (San Andrés desde Cartagena).

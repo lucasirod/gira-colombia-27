@@ -610,3 +610,24 @@ body[data-mix="on"] .seg-level button{opacity:.75}
 .concl div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
 .concl b{font-family:var(--display);font-size:17px}
 .concl p{font-size:14px;color:var(--muted);margin:4px 0 0}
+/* votación */
+.vote-t{min-width:720px}
+.vote-t th,.vote-t td{text-align:center;vertical-align:middle}
+.vote-t tbody th{text-align:left;font-family:var(--body);font-size:15px;letter-spacing:0;text-transform:none;color:var(--ink);font-weight:600}
+.vote-t thead th{vertical-align:bottom}
+.vote-t .blk-row th{font-size:10px;padding-bottom:0;border-bottom:0}
+.vt-b{display:block;font-family:var(--display);font-size:16px;letter-spacing:0;text-transform:none;color:var(--ink);font-weight:700}
+.vote-t thead small{font-size:10px}
+.vt{font-family:var(--display);font-weight:700;font-size:22px}
+.v0{color:var(--coral)}
+.v1{background:rgba(15,154,151,.10)}
+.v2{background:rgba(15,154,151,.22)}
+.v3{background:rgba(15,154,151,.38)}
+.v4{background:rgba(15,154,151,.55)}
+.vt-span{font-size:14px;font-family:var(--body)}
+.vt-na{color:var(--muted);font-style:italic}
+.vt-tot{font-family:var(--mono);color:var(--muted)}
+.vote-t tr.std th,.vote-t tr.std td{border-bottom:2px solid var(--ink)}
+.vote-t tr.std th{font-family:var(--mono);font-size:12px;text-transform:uppercase;color:var(--muted)}
+.vote-t tr.avg td,.vote-t tr.avg th{font-family:var(--mono);font-weight:600;background:var(--tint)}
+.vote-concl{margin-top:14px}
