@@ -14,8 +14,10 @@ público.
 
 - **Ida del grupo (JetSMART):** vie 8-ene, Aeroparque 20:00 → Santiago 22:22
   (JA 710); Santiago 02:13 → Medellín 06:28 del sáb 9 (JA 5839).
-- **Vuelta del grupo (LATAM):** sáb 23-ene, San Andrés → Bogotá → Lima →
-  Buenos Aires (LA 4364, LA 2391, LA 2465). Faltan los horarios.
+- **Vuelta del grupo (LATAM), Lucas, Mati y Seba:** sáb 23-ene, San Andrés
+  13:45 → Cartagena 15:05 (LA 4364); Cartagena 17:20 → Lima 21:05 (LA 2391);
+  dom 24, Lima 01:20 → Aeroparque 07:40 (LA 2465). Sin valija para despachar.
+  El sábado 23 en San Andrés es solo la mañana.
 - **Vuelta del Reja (LATAM):** sáb 23-ene, San Andrés 20:40 → Bogotá 22:50
   (LA 4269); dom 24, Bogotá 04:50 → Lima 08:05 (LA 2001); Lima 09:35 →
   Aeroparque 16:00 (LA 2380). Sin valija para despachar.

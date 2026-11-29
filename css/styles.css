@@ -571,3 +571,7 @@ body[data-mix="on"] .seg-level button{opacity:.75}
 .nights p{font-size:14px;color:var(--muted);margin:2px 0 0}
 @media (max-width:640px){.nights li{grid-template-columns:1fr}}
 .nights .st{justify-self:start}
+.legs{list-style:none;padding:0;margin:6px 0 2px;display:grid;gap:6px}
+.legs li{font-size:14px;color:var(--muted);display:flex;flex-direction:column}
+.legs li b{font-family:var(--mono);font-weight:500;font-size:14px;color:var(--ink)}
+.legs li.lay{font-family:var(--mono);font-size:12px;padding-left:10px;border-left:2px dashed var(--line)}
