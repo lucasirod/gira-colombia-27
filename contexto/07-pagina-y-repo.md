@@ -4,7 +4,7 @@ Publicada con GitHub Pages en https://lucasirod.github.io/gira-colombia-27/ (ram
 
 ## Estructura
 - `index.html`: 6 páginas en slides a pantalla completa (formato tomado de la plantilla de presentaciones de Minders: chips arriba a la izquierda, rombo con número de slide, pie "n / total"), con la paleta propia del viaje.
-  - **Confirmado:** lo real, no la propuesta: vuelos de cada uno, noche por noche (reservado / a definir / sin reservar) y qué falta sacar. Se actualiza con `08-reservas.md`.
+  - **Confirmado:** lo real, no la propuesta: vuelos de cada uno, calendario con el estado de cada día, los grises por decidir, traslados, noche por noche (reservado / a definir / sin reservar) y qué falta sacar. Se actualiza con `08-reservas.md`.
   - **Inicio:** portada, ¿por qué ahora?, ¿por qué Colombia?, ¿es solo un viaje de joda? (curva roja de salida vs. azul de naturaleza, sin cifras), ¿es solo para solteros?, presupuesto, levers de precio, vuelos, próximos pasos, tips. Las preguntas van grandes (`.q-big`) con un mensaje abajo (`.q-msg`). No hay slide de "por qué enero": Lucas no quiere abrir la discusión de la fecha en la página (la temporada seca se menciona en ¿por qué Colombia?).
   - **Día por día:** una slide por parada: título centrado con su "vibe"; arriba foto principal + info (costo según nivel, medidores, tabla "cómo lo calculamos" con alojamiento por noche y comida por día por nivel, hostels); abajo los días en 4 columnas (fecha, plan con fotos de la actividad, ajustado en rojo con cuánto se ahorra, con gustos en verde con cuánto se suma).
   - **Calendario:** grilla de enero 2027, colores por parada, vueltas marcadas.
