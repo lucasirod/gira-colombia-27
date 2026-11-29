@@ -28,8 +28,8 @@ público.
 |---|---|---|
 | 9 → 12 ene (3) | Medellín · Viajero Medellín Hostel, dorm mixto de 8 camas con baño, 5 camas | Reservado por Mati. Cancelación gratis hasta el 9-ene. Falta resolver el check-in (llegamos 06:28) |
 | 12 → 14 (2) | Minca | Sin reservar |
-| 14 → 15 (1) | Tayrona · Viajero Tayrona (afuera del parque, del lado de Buritaca; guarda las valijas la noche siguiente) | Sin reservar |
-| 15 → 16 (1) | Tayrona · Cabo San Juan (carpa o hamaca; se entra el 15 a las 8) | Sin reservar |
+| 14 → 17 (3) | Tayrona · Viajero Tayrona Hostel & Ecohabs | **Reservado por el Reja (29-11), del 14 al 17.** Choca con el plan (15 en Cabo San Juan, 16 ya en Cartagena): definir |
+| 15 → 16 (1) | Tayrona · Cabo San Juan (carpa o hamaca; se entra el 15 a las 8) | A definir |
 | 16 → 19 (3) | Cartagena · Getsemaní (llegamos el sábado a la noche) | Sin reservar |
 | 19 → 20 (1) | Barú | Sin reservar |
 | 20 → 23 (3) | San Andrés | Sin reservar |
