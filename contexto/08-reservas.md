@@ -30,8 +30,8 @@ público.
 | 12 → 14 (2) | Minca | Sin reservar |
 | 14 → 17 (3) | Tayrona · Viajero Tayrona Hostel & Ecohabs | **Reservado por el Reja (29-11).** La noche del 15 se paga igual aunque durmamos en carpa: ahí quedan las cosas |
 | 15 → 16 (1) | Tayrona · Cabo San Juan (carpa o hamaca; se entra el 15 a las 8) | Sin reservar |
-| 17 → 19 (2) | Cartagena · Getsemaní (llegamos el domingo; Cholón el lunes 18) | Sin reservar |
-| 19 → 20 (1) | Barú | Sin reservar |
+| 17 → 20 (3) | Cartagena · Viajero Cartagena Getsemaní Hostel & Rooftop (llegamos el domingo; Cholón el lunes 18) | **Reservado por el Reja (29-11).** Incluye la noche del 19 |
+| 19 → 20 (1) | Barú | A definir: dormir ahí con las cosas en el Viajero, o ir en el día |
 | 20 → 23 (3) | San Andrés | Sin reservar |
 
 ## Falta
