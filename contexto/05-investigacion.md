@@ -75,3 +75,19 @@ Cali (salsa, noche más local; queda para otro viaje), Eje Cafetero (se superpon
 
 ## Pendiente de confirmar
 Tarifas 2027 de Tayrona y de la tarjeta de San Andrés; horarios de los vuelos nuevos; precios reales de hostels para las fechas exactas; vigencia del decreto de Medellín.
+
+## Barú y la zona de Santa Marta (relevado el 29 de noviembre de 2026)
+
+**Barú.** Península al sur de Cartagena (Playa Blanca, y Cholón en la misma zona). ~35 km; taxi ~40 min; bus a Pasacaballos + moto o colectivo (más lento y barato); lanchas desde el muelle La Bodeguita, que salen entre 8 y 9 y vuelven a la tarde. De día está lleno de excursiones; dormir permite tenerla sin gente. Hay tours de plancton bioluminiscente de noche. Casi no hay info de hostels: chequear reseñas recientes. Fuentes: [El País](https://www.elpais.com.co/turismo/como-llegar-a-baru-desde-cartagena-y-cuanto-cuesta-2901.html), [Semana](https://www.semana.com/turismo/articulo/cuanto-cuesta-el-pasaje-de-bus-para-llegar-a-baru-desde-cartagena-haga-cuentas/202442/), [Promos Aéreas](https://promociones-aereas.com.ar/guia/como-llegar-a-baru-desde-cartagena-todas-las-opciones-y-precios-c), [GuruWalk (plancton)](https://www.guruwalk.com/es/walks/p119203-cartagena-excursion-de-un-dia-a-la-playa-de-baru-con-plancton-bioluminiscente-cGFub3B0ZXM).
+
+**Qué hacer en el día desde Santa Marta.**
+- Playa Cristal (dentro de Tayrona): solo en lancha desde Taganga, Neguanje o Santa Marta (~1 h), cupo de 350 personas por día; excursiones de ~7 h.
+- Playa Cinto: más tranquila, lancha desde Taganga (~1 h 15); llevar agua y comida.
+- Taganga (15–20 min en colectivo o taxi) y Playa Grande: medio día.
+- El Rodadero: ~20 min en taxi; playa urbana.
+- Centro histórico de Santa Marta y la Quinta de San Pedro Alejandrino (donde murió Bolívar).
+- Ciudad Perdida no va: son 4–5 días de trekking.
+- Ojo: de diciembre a abril hay viento y las lanchas se mueven mucho.
+Fuentes: [Lonely Planet](https://www.lonelyplanet.com/articles/scenic-and-wild-the-best-day-trips-from-santa-marta), [Tom Plan My Trip](https://www.tomplanmytrip.com/guide-best-beaches-santa-marta/), [Wikivoyage](https://en.wikivoyage.org/wiki/Santa_Marta), [Civitatis](https://www.civitatis.com/en/santa-marta/taganga-playa-grande-day-trip).
+
+**Valijas.** En el aeropuerto de Santa Marta no hay guardaequipaje. Opciones: hostel que las guarde (La Tortuga y Bacano lo ofrecen según los sitios de reserva), apps con puntos en la ciudad (Bounce, Qeepl, LuggageHero, Stasher), o Viajero Tayrona en la entrada del parque. Confirmar con el lugar. Fuentes: [Qeepl aeropuerto](https://qeepl.com/en/luggage-storage/santa-marta/santa-marta-airport), [Bounce](https://bounce.com/luggage-storage/santa-marta), [La Tortuga (Frommer's)](https://www.frommers.com/destinations/santa-marta/hotels/la-tortuga-hostel).
