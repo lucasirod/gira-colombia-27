@@ -553,3 +553,21 @@ body[data-mix="on"] .seg-level button{opacity:.75}
 .q-msg{font-family:var(--display);font-weight:700;font-size:clamp(20px,2.4vw,30px);line-height:1.2;color:var(--sea);max-width:900px}
 .slide--dark .q-msg{color:var(--sun)}
 .stage-btns{display:flex;gap:8px;flex-wrap:wrap}
+
+/* pestaña Confirmado */
+.st{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:4px;margin-right:6px;vertical-align:1px;white-space:nowrap}
+.st-ok{background:var(--sea);color:#fff}
+.st-no{background:var(--coral);color:#fff}
+.st-q{background:var(--sun);color:#2B2000}
+.conf-t{min-width:0}
+.conf-t th,.conf-t td{text-align:left;vertical-align:top}
+.conf-fl{margin-top:14px}
+.nights{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.nights li{display:grid;grid-template-columns:minmax(150px,210px) 1fr auto;gap:6px 16px;align-items:start;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.nights li.n-ok{border-left:5px solid var(--sea)}
+.nights li.n-no{border-left:5px solid var(--line)}
+.n-date{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.nights strong{font-family:var(--display);font-size:18px}
+.nights p{font-size:14px;color:var(--muted);margin:2px 0 0}
+@media (max-width:640px){.nights li{grid-template-columns:1fr}}
+.nights .st{justify-self:start}

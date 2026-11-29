@@ -26,3 +26,7 @@ Preguntas que fueron surgiendo mientras se armaba el viaje, y cómo quedaron.
 - Pancho 99% no: no quiere usar sus vacaciones para este viaje.
 - Iván no viene.
 - José no viene por fechas: recién puede a partir de abril.
+
+## 29 de noviembre de 2026
+- Ya están comprados los vuelos y el hostel de Medellín (detalle en `08-reservas.md`). Del 12 al 23 no hay nada reservado.
+- **En evaluación:** sumar Barú (dormir una noche en la isla, al lado de Cholón) y sacar Minca y/o Palomino para hacerle lugar.

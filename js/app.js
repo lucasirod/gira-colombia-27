@@ -202,7 +202,7 @@
   });
 
   /* ---------- páginas ---------- */
-  var PAGES=["inicio","dias","calendario","mapa","decisiones"];
+  var PAGES=["inicio","confirmado","dias","calendario","mapa","decisiones"];
   var ALIAS={viaje:"inicio",itinerario:"dias"};
   var actual="inicio";
   function showPage(p,opts){
