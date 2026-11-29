@@ -631,3 +631,5 @@ body[data-mix="on"] .seg-level button{opacity:.75}
 .vote-t tr.std th{font-family:var(--mono);font-size:12px;text-transform:uppercase;color:var(--muted)}
 .vote-t tr.avg td,.vote-t tr.avg th{font-family:var(--mono);font-weight:600;background:var(--tint)}
 .vote-concl{margin-top:14px}
+.vote-t tr.prop th,.vote-t tr.prop td{border-top:2px solid var(--ink)}
+.vote-t tr.prop th{color:var(--sea)}

@@ -47,3 +47,4 @@ Noches por bloque, sobre 14 (sáb 9 → sáb 23). Monti no votó todavía.
 | Seba | 3 | 2 | 3 | 2 | 0 | 4 |
 
 \* El Reja vuelve el sábado 23 a las 20:40. Palomino no aparece en ningún voto. El orden de los bloques es el de la opción A del gris 1 (San Andrés desde Cartagena).
+- **Plan del pizarrón (propuesta, cerca del promedio):** Medellín 9–11, Minca 12–13, Tayrona 14 (Cabo San Juan) y 15 (Viajero Tayrona), el 16 a Cartagena para la noche del sábado, Cartagena 16–18, Barú 19, San Andrés 20–22, vuelta 23. Con eso: gris 1 → San Andrés desde Cartagena; gris 2 → llegar el 20 (3 noches); gris 3 → Barú 1 noche, sale Palomino. Falta Monti.
