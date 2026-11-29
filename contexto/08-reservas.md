@@ -31,13 +31,13 @@ público.
 | 14 → 15 (1) | Tayrona · Cabo San Juan | Sin reservar |
 | 15 → 17 (2) | Palomino | A definir |
 | 17 → 20 (3) | Cartagena · Getsemaní | Sin reservar |
-| 20 → 23 (3) | San Andrés | Sin reservar |
+| 19 o 20 → 23 (4 o 3) | San Andrés | A definir (gris 2) |
 
 Llegamos a Medellín 06:28: pedirle al hostel guardar valijas o check-in temprano.
 
 ## Falta
 
-1. Cerrar el recorrido del 12 al 20 (¿Barú? ¿sacar Minca o Palomino?).
+1. Cerrar el recorrido del 12 al 23: los dos grises (San Andrés desde Cartagena o Santa Marta; llegar el mar 19 o el mié 20), ¿Barú? ¿sacar Minca o Palomino?
 2. Vuelta de Monti.
 3. Vuelos internos: Medellín → Santa Marta (mar 12) y Cartagena → San Andrés (mié 20).
 4. Hostels de la costa y San Andrés, con cancelación gratis.

@@ -579,3 +579,12 @@ body[data-mix="on"] .seg-level button{opacity:.75}
 .tr-t{min-width:640px}
 .tr-t td.d{font-family:var(--mono);font-size:13px;white-space:nowrap;color:var(--muted)}
 .tr-t tr.fly td:first-child{box-shadow:inset 4px 0 0 var(--deep)}
+.grises{display:grid;gap:16px}
+.gris{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.gris h3{font-family:var(--display);font-size:clamp(20px,2.2vw,26px);margin:4px 0 12px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.opt{border:1px dashed var(--line);border-radius:12px;padding:12px 14px}
+.opt-k{font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--sea)}
+.opt-r{font-weight:600;margin:4px 0 6px}
+.opt ul{margin:0;padding-left:18px;font-size:14px;color:var(--muted)}
+.gris .note{margin-top:12px}

@@ -30,3 +30,5 @@ Preguntas que fueron surgiendo mientras se armaba el viaje, y cómo quedaron.
 ## 29 de noviembre de 2026
 - Ya están comprados los vuelos y el hostel de Medellín (detalle en `08-reservas.md`). Del 12 al 23 no hay nada reservado.
 - **En evaluación:** sumar Barú (dormir una noche en la isla, al lado de Cholón) y sacar Minca y/o Palomino para hacerle lugar.
+- **Gris 1, el orden de la costa:** ¿a San Andrés desde Cartagena (Medellín → Santa Marta/Tayrona → Cartagena → San Andrés, el plan actual) o desde Santa Marta (enroque: Medellín → Cartagena → Tayrona → San Andrés)? Para la segunda hay que chequear el vuelo Santa Marta → San Andrés.
+- **Gris 2, cuánta isla:** ¿llegar a San Andrés el mar 19 (4 noches) o el mié 20 (3 noches)? En octubre había quedado en 3 porque 4 era mucho, pero ahora se sabe que el sábado 23 es solo la mañana (el grupo vuela 13:45).
