@@ -639,3 +639,8 @@ body[data-mix="on"] .seg-level button{opacity:.75}
 .tip-leg .tot{font-family:var(--mono);font-size:12px;color:var(--sea)}
 .tip-leg ul{margin:8px 0 0;padding-left:18px;font-size:14px;color:var(--muted);display:grid;gap:5px}
 .tip-leg b{color:var(--ink)}
+.prog{height:10px;border-radius:6px;background:rgba(255,255,255,.12);overflow:hidden;margin:4px 0 14px;max-width:560px}
+.prog i{display:block;height:100%;background:var(--sun)}
+.sum-t{min-width:700px}
+.sum-t td.who{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.sum-t td.d{font-family:var(--mono);font-size:13px;white-space:nowrap;color:var(--muted)}
