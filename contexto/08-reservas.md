@@ -38,7 +38,7 @@ público.
 
 1. Voto y vuelta de Monti.
 2. Check-in del 9 en Medellín: que Viajero guarde valijas y deje entrar temprano, o sumar la noche del 8.
-3. Vuelos internos: Medellín → Santa Marta elegido, JetSMART directo mar 12 6:35 → 7:54 (1 h 19 min); falta comprarlo, y la tarifa base no trae equipaje de mano (sumar la carry on). Salir del hostel ~4 am y Cartagena → San Andrés (mié 20, no muy temprano porque venimos de Barú).
+3. Vuelos internos: Medellín → Santa Marta elegido, JetSMART directo mar 12 6:35 → 7:54 (1 h 19 min); falta comprarlo, y la tarifa base no trae equipaje de mano (sumar la carry on); salir del hostel ~4 am. Cartagena → San Andrés (mié 20), sin elegir: no muy temprano porque venimos de Barú.
 4. Traslados con reserva: aeropuerto de Santa Marta → Minca (12); Minca → El Zaíno a las 6, con las valijas a Viajero Tayrona (14); Viajero Tayrona → Cartagena (16, ~6–7 h, salir 11 a más tardar).
 5. Alojamientos de la tabla, con cancelación gratis.
 6. Barco a Cholón, uno de los días de Cartagena.
