@@ -28,8 +28,8 @@ público.
 |---|---|---|
 | 9 → 12 ene (3) | Medellín · Viajero Medellín Hostel, dorm mixto de 8 camas con baño, 5 camas | Reservado por Mati. Cancelación gratis hasta el 9-ene. Falta resolver el check-in (llegamos 06:28) |
 | 12 → 14 (2) | Minca | Sin reservar |
-| 14 → 15 (1) | Tayrona · Cabo San Juan (carpa o hamaca) | Sin reservar |
-| 15 → 16 (1) | Tayrona · Viajero Tayrona (afuera del parque, del lado de Buritaca; recibe las valijas el 14) | Sin reservar |
+| 14 → 15 (1) | Tayrona · Viajero Tayrona (afuera del parque, del lado de Buritaca; guarda las valijas la noche siguiente) | Sin reservar |
+| 15 → 16 (1) | Tayrona · Cabo San Juan (carpa o hamaca; se entra el 15 a las 8) | Sin reservar |
 | 16 → 19 (3) | Cartagena · Getsemaní (llegamos el sábado a la noche) | Sin reservar |
 | 19 → 20 (1) | Barú | Sin reservar |
 | 20 → 23 (3) | San Andrés | Sin reservar |
@@ -39,7 +39,7 @@ público.
 1. Voto y vuelta de Monti.
 2. Check-in del 9 en Medellín: que Viajero guarde valijas y deje entrar temprano, o sumar la noche del 8.
 3. Vuelos internos: Medellín → Santa Marta elegido, JetSMART directo mar 12 6:35 → 7:54 (1 h 19 min); falta comprarlo, y la tarifa base no trae equipaje de mano (sumar la carry on); salir del hostel ~4 am. Cartagena → San Andrés (mié 20), sin elegir: no muy temprano porque venimos de Barú.
-4. Traslados con reserva: aeropuerto de Santa Marta → Minca (12); Minca → El Zaíno a las 6, con las valijas a Viajero Tayrona (14); Viajero Tayrona → Cartagena (16, ~6–7 h, salir 11 a más tardar).
+4. Traslados con reserva: aeropuerto de Santa Marta → Minca (12); Minca → Viajero Tayrona con las valijas (14); Cabo San Juan → Viajero → Cartagena (16: salir de Cabo 7 am, del Viajero 11 a más tardar, ~6–7 h de ruta).
 5. Alojamientos de la tabla, con cancelación gratis.
 6. Barco a Cholón, uno de los días de Cartagena.
 
